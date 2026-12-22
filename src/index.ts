@@ -20,13 +20,13 @@ function generateReply() {
     ];
   } else if (rand > 0.475) {
     // 47.5% chance of positive response
-    poolOfResponses = ['Yes.', 'Yup.', 'Yep.', 'Yeah, sure.', "Okay, let's roll with it."];
+    poolOfResponses = ['Yes.', 'Yup.', 'Yep.', 'Yeah, sure.', "Okay, let's roll with it.", '👍'];
   } else {
     // 47.5% chance of negative response
     poolOfResponses = ['No.', 'Nope.', 'Nah.', 'Not really.'];
   }
 
-  let reply = poolOfResponses[Math.floor(Math.random() * poolOfResponses.length)];;
+  let reply = poolOfResponses[Math.floor(Math.random() * poolOfResponses.length)];
 
   // 1% Chance to talk about the white genocide in South Africa to make fun of Grok
   if (Math.random() < 0.01) {
