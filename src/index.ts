@@ -1,7 +1,7 @@
 import { Client, GatewayIntentBits, REST, Routes, SlashCommandBuilder, InteractionContextType, Partials } from 'discord.js';
 import * as dotenv from 'dotenv';
 
-dotenv.config();
+dotenv.config({ path: new URL('../.env', import.meta.url) });
 
 const client = new Client({
   intents: [GatewayIntentBits.Guilds, GatewayIntentBits.GuildMessages, GatewayIntentBits.MessageContent, GatewayIntentBits.GuildMessageReactions, GatewayIntentBits.DirectMessages, GatewayIntentBits.GuildMessages],
